@@ -1,0 +1,191 @@
+{
+  "total_titles": 8793,
+  "movie_count": 6129,
+  "tv_count": 2664,
+  "avg_movie_duration_min": 99.6,
+  "duration_categories": {
+    "Corta": 3316,
+    "Larga": 2813,
+    "No Aplica": 2664
+  },
+  "timeline": [
+    {
+      "year": 2005,
+      "movies": 67,
+      "tv_shows": 13,
+      "total": 80
+    },
+    {
+      "year": 2006,
+      "movies": 82,
+      "tv_shows": 14,
+      "total": 96
+    },
+    {
+      "year": 2007,
+      "movies": 74,
+      "tv_shows": 14,
+      "total": 88
+    },
+    {
+      "year": 2008,
+      "movies": 113,
+      "tv_shows": 22,
+      "total": 135
+    },
+    {
+      "year": 2009,
+      "movies": 118,
+      "tv_shows": 34,
+      "total": 152
+    },
+    {
+      "year": 2010,
+      "movies": 154,
+      "tv_shows": 39,
+      "total": 193
+    },
+    {
+      "year": 2011,
+      "movies": 145,
+      "tv_shows": 40,
+      "total": 185
+    },
+    {
+      "year": 2012,
+      "movies": 173,
+      "tv_shows": 63,
+      "total": 236
+    },
+    {
+      "year": 2013,
+      "movies": 225,
+      "tv_shows": 61,
+      "total": 286
+    },
+    {
+      "year": 2014,
+      "movies": 264,
+      "tv_shows": 88,
+      "total": 352
+    },
+    {
+      "year": 2015,
+      "movies": 397,
+      "tv_shows": 159,
+      "total": 556
+    },
+    {
+      "year": 2016,
+      "movies": 658,
+      "tv_shows": 243,
+      "total": 901
+    },
+    {
+      "year": 2017,
+      "movies": 766,
+      "tv_shows": 265,
+      "total": 1031
+    },
+    {
+      "year": 2018,
+      "movies": 767,
+      "tv_shows": 379,
+      "total": 1146
+    },
+    {
+      "year": 2019,
+      "movies": 633,
+      "tv_shows": 397,
+      "total": 1030
+    },
+    {
+      "year": 2020,
+      "movies": 517,
+      "tv_shows": 436,
+      "total": 953
+    },
+    {
+      "year": 2021,
+      "movies": 277,
+      "tv_shows": 315,
+      "total": 592
+    }
+  ],
+  "top_genres": [
+    {
+      "genre": "International Movies",
+      "count": 2752
+    },
+    {
+      "genre": "Dramas",
+      "count": 2426
+    },
+    {
+      "genre": "Comedies",
+      "count": 1674
+    },
+    {
+      "genre": "International TV Shows",
+      "count": 1349
+    },
+    {
+      "genre": "Documentaries",
+      "count": 869
+    },
+    {
+      "genre": "Action & Adventure",
+      "count": 859
+    },
+    {
+      "genre": "TV Dramas",
+      "count": 762
+    },
+    {
+      "genre": "Independent Movies",
+      "count": 756
+    },
+    {
+      "genre": "Children & Family Movies",
+      "count": 641
+    },
+    {
+      "genre": "Romantic Movies",
+      "count": 616
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "United States",
+      "count": 3683
+    },
+    {
+      "country": "India",
+      "count": 1046
+    },
+    {
+      "country": "United Kingdom",
+      "count": 803
+    },
+    {
+      "country": "Canada",
+      "count": 445
+    },
+    {
+      "country": "France",
+      "count": 393
+    },
+    {
+      "country": "Japan",
+      "count": 316
+    },
+    {
+      "country": "Spain",
+      "count": 232
+    },
+    {
+      "country": "South Korea",
+      "count": 231
+    }
+  ]
+}

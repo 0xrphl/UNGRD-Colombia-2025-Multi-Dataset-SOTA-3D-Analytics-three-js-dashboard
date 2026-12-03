@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "fc4616f17458e2d62c02",
+  "position": {
+    "x": 1540,
+    "y": 10,
+    "z": 300,
+    "height": 80,
+    "width": 115,
+    "tabOrder": 300
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "Total_Viviendas_Destruidas"
+                }
+              },
+              "queryRef": "emergencias_procesado.Total_Viviendas_Destruidas",
+              "nativeQueryRef": "Total_Viviendas_Destruidas"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "emergencias_procesado"
+                  }
+                },
+                "Property": "Total_Viviendas_Destruidas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

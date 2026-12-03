@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "c991fae59fca199482ab",
+  "position": {
+    "x": 650,
+    "y": 105,
+    "z": 510,
+    "height": 465,
+    "width": 610,
+    "tabOrder": 510
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "EVENTO"
+                }
+              },
+              "queryRef": "emergencias_procesado.EVENTO",
+              "nativeQueryRef": "EVENTO",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "Total_Viviendas_Destruidas"
+                }
+              },
+              "queryRef": "emergencias_procesado.Total_Viviendas_Destruidas",
+              "nativeQueryRef": "Total_Viviendas_Destruidas"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "emergencias_procesado"
+                  }
+                },
+                "Property": "Total_Viviendas_Destruidas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

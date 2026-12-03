@@ -1,0 +1,133 @@
+{
+  "total_revenue_cop": 1236901582.0,
+  "total_units_sold": 251573,
+  "avg_unit_price_cop": 4938.27,
+  "brands": [
+    {
+      "brand": "CocaCola",
+      "revenue": 258662581.0,
+      "units": 51975,
+      "avg_price": 5027.92
+    },
+    {
+      "brand": "Colombiana",
+      "revenue": 246857857.0,
+      "units": 50774,
+      "avg_price": 4928.01
+    },
+    {
+      "brand": "Manzana",
+      "revenue": 239927252.0,
+      "units": 48706,
+      "avg_price": 5012.65
+    },
+    {
+      "brand": "Pepsi",
+      "revenue": 236015461.0,
+      "units": 47612,
+      "avg_price": 4881.31
+    },
+    {
+      "brand": "Saviloe",
+      "revenue": 255438431.0,
+      "units": 52506,
+      "avg_price": 4842.06
+    }
+  ],
+  "regions": [
+    {
+      "region": "Amazonía",
+      "revenue": 275497743.0,
+      "units": 56107
+    },
+    {
+      "region": "Orinoquía",
+      "revenue": 260550961.0,
+      "units": 51483
+    },
+    {
+      "region": "Pacífica",
+      "revenue": 243747475.0,
+      "units": 49086
+    },
+    {
+      "region": "Andina",
+      "revenue": 242610424.0,
+      "units": 52197
+    },
+    {
+      "region": "Caribe",
+      "revenue": 214494979.0,
+      "units": 42700
+    }
+  ],
+  "departments": [
+    {
+      "departamento": "Meta",
+      "revenue": 77792438.0,
+      "units": 15657
+    },
+    {
+      "departamento": "Valle del Cauca",
+      "revenue": 76072351.0,
+      "units": 14245
+    },
+    {
+      "departamento": "Casanare",
+      "revenue": 69747033.0,
+      "units": 14061
+    },
+    {
+      "departamento": "Vichada",
+      "revenue": 62822923.0,
+      "units": 10969
+    },
+    {
+      "departamento": "Nariño",
+      "revenue": 58762534.0,
+      "units": 11841
+    },
+    {
+      "departamento": "Chocó",
+      "revenue": 58362122.0,
+      "units": 11843
+    },
+    {
+      "departamento": "Guaviare",
+      "revenue": 57043043.0,
+      "units": 10155
+    },
+    {
+      "departamento": "Cauca",
+      "revenue": 50550468.0,
+      "units": 11157
+    }
+  ],
+  "retailers": [
+    {
+      "retailer": "ColMarket",
+      "revenue": 223612205.0,
+      "units": 44791
+    },
+    {
+      "retailer": "ComercioExpress",
+      "revenue": 253293719.0,
+      "units": 52981
+    },
+    {
+      "retailer": "DistribuYA",
+      "revenue": 273169405.0,
+      "units": 54693
+    },
+    {
+      "retailer": "SuperCol",
+      "revenue": 246186899.0,
+      "units": 48004
+    },
+    {
+      "retailer": "TiendaMax",
+      "revenue": 240639354.0,
+      "units": 51104
+    }
+  ]
+}

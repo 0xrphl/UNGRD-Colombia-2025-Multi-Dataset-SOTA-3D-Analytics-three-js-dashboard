@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "fcce81d920e67b473050",
+  "position": {
+    "x": 477.7124428230448,
+    "y": 10.790219447748445,
+    "z": 2000,
+    "height": 89.264542704100776,
+    "width": 200.10952430369844,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "processed_netflix"
+                    }
+                  },
+                  "Property": "TV_Shows_Count"
+                }
+              },
+              "queryRef": "processed_netflix.TV_Shows_Count",
+              "nativeQueryRef": "TV_Shows_Count"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "processed_netflix"
+                  }
+                },
+                "Property": "TV_Shows_Count"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

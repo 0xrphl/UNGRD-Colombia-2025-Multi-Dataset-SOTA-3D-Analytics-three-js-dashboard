@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "4a01dcbc30738d1a9ef4",
+  "position": {
+    "x": 715,
+    "y": 10,
+    "z": 220,
+    "height": 80,
+    "width": 290,
+    "tabOrder": 220
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "FECHA"
+                }
+              },
+              "queryRef": "emergencias_procesado.FECHA",
+              "nativeQueryRef": "FECHA",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

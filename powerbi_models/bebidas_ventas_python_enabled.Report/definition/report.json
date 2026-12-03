@@ -1,0 +1,106 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU09",
+      "reportVersionAtImport": {
+        "visual": "2.13.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "ReportThemeDark",
+      "reportVersionAtImport": {
+        "visual": "2.13.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU09",
+          "path": "BaseThemes/Fluent2-CY26SU09.json",
+          "type": "BaseTheme"
+        },
+        {
+          "name": "ReportThemeDark",
+          "path": "BuiltInThemes/ReportThemeDark.json",
+          "type": "CustomTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Logo-UNGRD11045732038425116.png",
+          "path": "Logo-UNGRD11045732038425116.png",
+          "type": "Image"
+        },
+        {
+          "name": "netflix-35463312015973777.png",
+          "path": "netflix-35463312015973777.png",
+          "type": "Image"
+        },
+        {
+          "name": "ungrd_top10_departamentos_afectados.png",
+          "path": "ungrd_top10_departamentos_afectados.png",
+          "type": "Image"
+        },
+        {
+          "name": "ungrd_eventos_viviendas_destruidas.png",
+          "path": "ungrd_eventos_viviendas_destruidas.png",
+          "type": "Image"
+        },
+        {
+          "name": "ungrd_serie_temporal_emergencias.png",
+          "path": "ungrd_serie_temporal_emergencias.png",
+          "type": "Image"
+        },
+        {
+          "name": "ungrd_mapa_calor_eventos.png",
+          "path": "ungrd_mapa_calor_eventos.png",
+          "type": "Image"
+        },
+        {
+          "name": "ungrd_incendios_viviendas_informales.png",
+          "path": "ungrd_incendios_viviendas_informales.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": false,
+    "useDefaultAggregateDisplayName": true,
+    "queryLimitOption": "None",
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
+  }
+}

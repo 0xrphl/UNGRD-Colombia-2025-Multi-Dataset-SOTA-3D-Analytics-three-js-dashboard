@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "bebidas_ventas_python_enabled"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "301351db-7ec0-4c5d-b210-53c639ce88eb"
+  }
+}

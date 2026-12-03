@@ -1,0 +1,159 @@
+{
+  "total_revenue": 10666684.54,
+  "total_orders": 19960,
+  "total_customers": 4338,
+  "avg_order_value": 534.4,
+  "top_products": [
+    {
+      "description": "DOTCOM POSTAGE",
+      "revenue": 206248.77,
+      "quantity": 706
+    },
+    {
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "revenue": 174484.74,
+      "quantity": 13879
+    },
+    {
+      "description": "PAPER CRAFT , LITTLE BIRDIE",
+      "revenue": 168469.6,
+      "quantity": 80995
+    },
+    {
+      "description": "WHITE HANGING HEART T-LIGHT HOLD",
+      "revenue": 106292.77,
+      "quantity": 37891
+    },
+    {
+      "description": "PARTY BUNTING",
+      "revenue": 99504.33,
+      "quantity": 18295
+    },
+    {
+      "description": "JUMBO BAG RED RETROSPOT",
+      "revenue": 94340.05,
+      "quantity": 48474
+    },
+    {
+      "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "revenue": 81700.92,
+      "quantity": 78033
+    },
+    {
+      "description": "Manual",
+      "revenue": 78112.82,
+      "quantity": 7225
+    },
+    {
+      "description": "POSTAGE",
+      "revenue": 78101.88,
+      "quantity": 3150
+    },
+    {
+      "description": "RABBIT NIGHT LIGHT",
+      "revenue": 66964.99,
+      "quantity": 30788
+    }
+  ],
+  "monthly_timeline": [
+    {
+      "month": "2010-12",
+      "revenue": 823746.14,
+      "orders": 1559
+    },
+    {
+      "month": "2011-01",
+      "revenue": 691364.56,
+      "orders": 1086
+    },
+    {
+      "month": "2011-02",
+      "revenue": 523631.89,
+      "orders": 1100
+    },
+    {
+      "month": "2011-03",
+      "revenue": 717639.36,
+      "orders": 1454
+    },
+    {
+      "month": "2011-04",
+      "revenue": 537808.62,
+      "orders": 1246
+    },
+    {
+      "month": "2011-05",
+      "revenue": 770536.02,
+      "orders": 1681
+    },
+    {
+      "month": "2011-06",
+      "revenue": 761739.9,
+      "orders": 1533
+    },
+    {
+      "month": "2011-07",
+      "revenue": 719221.19,
+      "orders": 1475
+    },
+    {
+      "month": "2011-08",
+      "revenue": 759138.38,
+      "orders": 1361
+    },
+    {
+      "month": "2011-09",
+      "revenue": 1058590.17,
+      "orders": 1837
+    },
+    {
+      "month": "2011-10",
+      "revenue": 1154979.3,
+      "orders": 2040
+    },
+    {
+      "month": "2011-11",
+      "revenue": 1509496.33,
+      "orders": 2769
+    },
+    {
+      "month": "2011-12",
+      "revenue": 638792.68,
+      "orders": 819
+    }
+  ],
+  "country_breakdown": [
+    {
+      "country": "United Kingdom",
+      "revenue": 9025222.08
+    },
+    {
+      "country": "Netherlands",
+      "revenue": 285446.34
+    },
+    {
+      "country": "EIRE",
+      "revenue": 283453.96
+    },
+    {
+      "country": "Germany",
+      "revenue": 228867.14
+    },
+    {
+      "country": "France",
+      "revenue": 209715.11
+    },
+    {
+      "country": "Australia",
+      "revenue": 138521.31
+    },
+    {
+      "country": "Spain",
+      "revenue": 61577.11
+    },
+    {
+      "country": "Switzerland",
+      "revenue": 57089.9
+    }
+  ]
+}

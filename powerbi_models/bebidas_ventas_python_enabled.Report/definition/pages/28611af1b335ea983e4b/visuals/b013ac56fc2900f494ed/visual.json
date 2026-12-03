@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "b013ac56fc2900f494ed",
+  "position": {
+    "x": 1660,
+    "y": 15,
+    "z": 220,
+    "height": 80,
+    "width": 240,
+    "tabOrder": 220
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "processed_netflix"
+                    }
+                  },
+                  "Property": "release_year"
+                }
+              },
+              "queryRef": "processed_netflix.release_year",
+              "nativeQueryRef": "release_year",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "a97488ff570784634edb",
+  "position": {
+    "x": 980,
+    "y": 590,
+    "z": 610,
+    "height": 470,
+    "width": 920,
+    "tabOrder": 610
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "DEPARTAMENTO"
+                }
+              },
+              "queryRef": "emergencias_procesado.DEPARTAMENTO",
+              "nativeQueryRef": "DEPARTAMENTO",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "Total_Incendios_Estructurales"
+                }
+              },
+              "queryRef": "emergencias_procesado.Total_Incendios_Estructurales",
+              "nativeQueryRef": "Total_Incendios_Estructurales"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "emergencias_procesado"
+                    }
+                  },
+                  "Property": "Incendios_Vivienda_Informal"
+                }
+              },
+              "queryRef": "emergencias_procesado.Incendios_Vivienda_Informal",
+              "nativeQueryRef": "Incendios_Vivienda_Informal"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "emergencias_procesado"
+                  }
+                },
+                "Property": "Total_Incendios_Estructurales"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

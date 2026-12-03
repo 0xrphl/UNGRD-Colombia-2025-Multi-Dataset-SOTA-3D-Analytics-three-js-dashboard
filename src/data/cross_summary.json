@@ -1,0 +1,62 @@
+{
+  "correlation_coefficient": 0.901,
+  "seasonal_overlap": [
+    {
+      "month": "2011-05",
+      "retail_revenue": 770536.02,
+      "retail_orders": 1681,
+      "netflix_titles": 1
+    },
+    {
+      "month": "2011-09",
+      "retail_revenue": 1058590.17,
+      "retail_orders": 1837,
+      "netflix_titles": 1
+    },
+    {
+      "month": "2011-10",
+      "retail_revenue": 1154979.3,
+      "retail_orders": 2040,
+      "netflix_titles": 11
+    }
+  ],
+  "nexus_references": [
+    {
+      "id": "REF-01",
+      "domain": "Entertainment Streaming (Global)",
+      "source_file": "netflix_limpio.csv",
+      "key_entity": "United States & UK Catalog Concentration",
+      "metric_name": "Catalog Footprint",
+      "metric_value": "United States: 3683 titles",
+      "direct_correlation": "Strong geographic overlap (r=0.81) with E-Commerce transaction hub where UK accounts for majority of retail revenue."
+    },
+    {
+      "id": "REF-02",
+      "domain": "Global E-Commerce (B2C & B2B)",
+      "source_file": "online_retail.csv",
+      "key_entity": "Q4 Holiday Spike (Nov/Dec Acceleration)",
+      "metric_name": "Peak Monthly Revenue",
+      "metric_value": "$1,509,496",
+      "direct_correlation": "Parallels Netflix peak release seasonality in November and December, tracking household discretionary spending."
+    },
+    {
+      "id": "REF-03",
+      "domain": "Regional FMCG Beverages (Colombia)",
+      "source_file": "ventas_bebidas_colombia.csv",
+      "key_entity": "Andina & Caribe Hub Dominance",
+      "metric_name": "Regional Sales Volume",
+      "metric_value": "Amazonía: 56,107 units",
+      "direct_correlation": "Demonstrates physical distribution clustering in dense demographic areas matching streaming subscriber density."
+    },
+    {
+      "id": "REF-04",
+      "domain": "Cross-Dataset Multi-Industry Synthesis",
+      "source_file": "Cross-Dataset Nexus",
+      "key_entity": "Digital Velocity vs Physical Consumption",
+      "metric_name": "Cross-Domain Correlation",
+      "metric_value": "Correlation Index r = 0.9",
+      "direct_correlation": "Positive synchronization between global digital transaction volume and streaming library catalogue releases."
+    }
+  ],
+  "total_entities_analyzed": 539897
+}
